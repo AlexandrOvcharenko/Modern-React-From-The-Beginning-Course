@@ -1,6 +1,8 @@
+import { Link } from 'react-router'
+
 const CoinCard = ({ coin }) => {
   return (
-    <div className='coin-card'>
+    <Link to={`/coin/${coin.id}`} className='coin-card'>
       <div className='coin-header'>
         <img src={coin.image} alt={coin.name} className='coin-image' />
         <div>
@@ -16,7 +18,7 @@ const CoinCard = ({ coin }) => {
       >
         {coin.price_change_percentage_24h?.toFixed(2)}%
       </p>
-    </div>
+    </Link>
   )
 }
 
